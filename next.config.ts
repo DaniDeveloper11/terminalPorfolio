@@ -1,9 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  // Fully static site → `out/` (Cloudflare Pages: build `npm run build`, output `out`).
+  // Note: cacheComponents / partialPrefetching are not supported with `export`.
+  output: "export",
   turbopack: {
     root: process.cwd(),
     rules: {

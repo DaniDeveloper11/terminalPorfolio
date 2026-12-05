@@ -3,6 +3,7 @@ import { ProjectDetailPage } from "@/views/ProjectDetailPage";
 import { getProjectOr404, projectMetadata, projectStaticParams } from "@/lib/seo";
 
 export const generateStaticParams = projectStaticParams;
+export const dynamicParams = false;
 
 export async function generateMetadata({ params }: PageProps<"/es/projects/[slug]">): Promise<Metadata> {
   const { slug } = await params;
